@@ -1,0 +1,20 @@
+{
+  "focal_class": {
+    "identifier": "Calculator",
+    "file": "src/main/java/example/Calculator.java",
+    "fields": []
+  },
+  "focal_method": {
+    "identifier": "add",
+    "signature": "int add(int a, int b)",
+    "body": "return a + b;"
+  },
+  "test_class": {
+    "identifier": "CalculatorTest",
+    "file": "src/test/java/example/CalculatorTest.java"
+  },
+  "test_case": {
+    "identifier": "testAdd",
+    "body": "@Test\npublic void testAdd() {\n    Calculator calculator = new Calculator();\n    assertEquals(5, calculator.add(2, 3));\n}"
+  }
+}

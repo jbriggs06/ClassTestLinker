@@ -1,0 +1,19 @@
+digraph ClassTestLinker {
+  graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.35", ranksep="0.6", fontname="Helvetica", label="ClassTestLinker experiment pipeline", labelloc="t", fontsize="20"];
+  node [shape=box, style="rounded,filled", fillcolor="#F4F6F8", color="#586A7C", fontname="Helvetica", fontsize="13", margin="0.18,0.12"];
+  edge [color="#586A7C", arrowsize=0.8];
+  data [label="Classes2Test-format JSON inputs\n(focal class, method, original test)"];
+  generate [label="generate_llm_tests.py\nzero-shot / few-shot / CoT"];
+  human [label="Human-written tests"];
+  generated [label="Generated test snippets\nthree experimental conditions"];
+  analyze [label="class_test_linker.py\nshared regex-based structural analysis"];
+  csv [label="Four labeled CSV outputs"];
+  combine [label="combine_results.py\naggregate metrics by test source"];
+  results [label="Comparative tables and figures"];
+  data -> human;
+  data -> generate;
+  generate -> generated;
+  human -> analyze;
+  generated -> analyze;
+  analyze -> csv -> combine -> results;
+}

@@ -1,0 +1,5 @@
+# Static analysis itself needs only the Python standard library.
+# install these to use the aggregation, plotting, and optional LLM generation:
+pandas>=2.0,<3
+matplotlib>=3.8,<4
+openai>=1.0,<3
