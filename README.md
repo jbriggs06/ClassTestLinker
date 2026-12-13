@@ -146,4 +146,4 @@ Upstream research components are external to ClassTestLinker:
 - [Classes2Test / AgoneTest research source](https://github.com/lopsandrea/classes2test)
 - [AgoneTest publication](https://arxiv.org/abs/2511.20403)
 
-This repository's MIT license covers the repository-authored software and documentation, **not** third-party Classes2Test datasets, upstream frameworks, or their rights. No research report is included.
+This repository's MIT license covers the repository-authored software and documentation, **not** third-party Classes2Test datasets, upstream frameworks, or their rights.
